@@ -13,7 +13,7 @@ workflows:
         - 'actions/setup-go@v7.1.0'
         - 'golangci/golangci-lint-action@v9.3.0'
         - 'hashicorp/setup-terraform@v4.0.1'
-        - 'j178/prek-action@v3.1.1'
+        - 'j178/prek-action@v3.1.2'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
@@ -45,8 +45,8 @@ dependencies:
         commit: 'sha1-dfe3c3f87815947d99a8997f908cb6525fc44e9e'
         owner_id: 761456
         repo_id: 258271226
-    'j178/prek-action@v3.1.1':
-        ref: 'v3.1.1'
-        commit: 'sha1-7b101f8338a08d2bd6fdb3625e4e7692428763a3'
+    'j178/prek-action@v3.1.2':
+        ref: 'v3.1.2'
+        commit: 'sha1-ffc18817213fd6a7359ef0c4a8f3bcbc1590bee2'
         owner_id: 10510431
         repo_id: 1052387486

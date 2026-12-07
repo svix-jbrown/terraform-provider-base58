@@ -68,9 +68,9 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: j178/prek-action@v3.1.1
+      - uses: j178/prek-action@v3.1.2
       - name: Verify the workflow lockfile
-        uses: j178/prek-action@v3.1.1
+        uses: j178/prek-action@v3.1.2
         env:
           GH_TOKEN: ${{ github.token }}
         with:
